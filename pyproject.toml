@@ -1,0 +1,3 @@
+[tool.poetry]
+name = "softlight"
+version = "0.1.0"
